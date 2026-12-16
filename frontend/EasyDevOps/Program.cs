@@ -29,6 +29,6 @@ Console.WriteLine();
 Console.ForegroundColor = ConsoleColor.Green;
 Console.WriteLine("EasyDevOps");
 Console.ResetColor();
-Console.WriteLine("Versie 0.1 - frontend");
+Console.WriteLine("Versie 0.2 - frontend");
 Console.WriteLine("The current time is " + DateTime.Now);
 Console.WriteLine();
