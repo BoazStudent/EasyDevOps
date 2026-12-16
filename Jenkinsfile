@@ -54,7 +54,7 @@ pipeline {
                 // Snyk controleert de NuGet-afhankelijkheden op bekende kwetsbaarheden
                 snykSecurity(
                     snykInstallation: 'snyk',
-                    snykTokenId: 'snyk-token',
+                    snykTokenId: 'e72e3396-b3dd-497c-82b9-79914f8f9f36',   // Snyk API Token-credential in Jenkins
                     targetFile: 'frontend/EasyDevOps/obj/project.assets.json',
                     severity: 'high',
                     failOnIssues: true
